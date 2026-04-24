@@ -138,13 +138,13 @@ EPS/
 
 系统主要界面包括：
 
-- ![登录界面](src/images/LoginTest.png)
-- ![主界面(包含功能菜单)](src/images/MainTest.png)
-- ![添加快递单](src/images/AddShippingLabelTest.png)
-- ![修改快递单](src/images/ShippingLabelTest.png)
-- ![打印快递单](src/images/PrintShippingLabelTest.png)
-- ![添加用户](src/images/AddUserTest.png)
-- ![修改密码](src/images/ChangePasswordTest.png)
+- ![登录界面](EPS/src/images/LoginTest.png)
+- ![主界面(包含功能菜单)](EPS/src/images/MainTest.png)
+- ![添加快递单](EPS/src/images/AddShippingLabelTest.png)
+- ![修改快递单](EPS/src/images/ShippingLabelTest.png)
+- ![打印快递单](EPS/src/images/PrintShippingLabelTest.png)
+- ![添加用户](EPS/src/images/AddUserTest.png)
+- ![修改密码](EPS/src/images/ChangePasswordTest.png)
 
 ## 许可证
 
